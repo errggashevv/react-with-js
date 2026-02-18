@@ -1,0 +1,18 @@
+.one{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 700px;
+  height: 500px;
+  background-color: gray;
+  border-radius: 10px;
+  color: #fff;
+  margin-left: 400px;
+  margin-top: 100px;
+}
+
+.hh{
+  font-size: 80px;
+  margin-left: 200px;
+}
+
